@@ -1,1 +1,4 @@
-console.log("Hello World!")
+const a = "Ali";
+console.log("Hello World!");
+
+console.log(a);
